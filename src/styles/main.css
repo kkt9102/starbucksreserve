@@ -1,0 +1,134 @@
+.section_view {
+  min-height: 100vh;
+  background: var(--default-color);
+}
+/* re_sc_0 */
+.re_sc_0 {
+  &::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('../assets/images/section_back_img_1.jpg') no-repeat;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: 1;
+  }
+  > * {
+    z-index: 2;
+  }
+  .main_logo {
+    padding-top: 10rem;
+    img {
+      margin-top: 11.5rem;
+    }
+  }
+  .txt_box {
+    margin: 5rem auto 0 auto;
+    > * {
+      color: var(--point-color);
+    }
+    .sub_txt {
+      font-size: 2.5rem;
+      font-weight: 400;
+    }
+    .main_txt {
+      margin-top: 2rem;
+      font-size: 4.5rem;
+      font-weight: 600;
+    }
+  }
+}
+
+/* re_sc_1 */
+.re_sc_1 {
+  &::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 35%;
+    bottom: 0;
+    left: 0;
+    background: url('../assets/images/section_back_img_2.png');
+    background-size: cover;
+    opacity: 0.3;
+  }
+  .page_title {
+    padding-top: 8rem;
+  }
+  .txt_box {
+    > * {
+      color: var(--default-text);
+    }
+    .sub_txt {
+      margin-top: 4rem;
+      font-size: 2.5rem;
+      font-weight: 400;
+    }
+    .sub_tit {
+      margin-top: 1rem;
+      font-size: 3.6rem;
+      font-weight: 600;
+    }
+    ol li {
+      text-align: center;
+    }
+    .cont_1 {
+      margin-top: 2rem;
+      ol li {
+        font-size: 1.8rem;
+        font-weight: 500;
+        line-height: 3rem;
+      }
+    }
+    .cont_2 {
+      margin-top: 2rem;
+      ol li {
+        font-size: 1.7rem;
+        line-height: 2.5rem;
+      }
+    }
+  }
+}
+
+/* re_sc_2 */
+.re_sc_2 {
+  &::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 35%;
+    bottom: 0;
+    left: 0;
+    background: url('../assets/images/section_back_img_3.png');
+    background-size: cover;
+    opacity: 0.3;
+  }
+  .page_title {
+    padding-top: 8rem;
+  }
+}
+
+/* re_sc_3 */
+.re_sc_3 {
+  .page_title {
+    padding-top: 8rem;
+  }
+  .sub_txt {
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: var(--default-text);
+  }
+}
+
+/* re_sc_4 */
+.re_sc_4 {
+  .map_frame {
+    width: 91%;
+    margin: 3rem auto 0 auto;
+    border: 2px solid var(--point-color);
+  }
+  #map {
+    height: 80vh;
+  }
+}

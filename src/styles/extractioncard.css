@@ -1,0 +1,114 @@
+.extra_card {
+  max-width: 60%;
+  margin: 4rem auto 0 auto;
+  &:not(.detail_view) ul li:nth-child(2n + 2) {
+    top: 14rem;
+  }
+  ul li {
+    flex-direction: column;
+    max-width: 18rem;
+    width: 18rem;
+    padding: 1.5rem 0;
+    border-radius: 10px;
+    border: 2px solid var(--point-color);
+    transition: box-shadow 0.3s;
+    &:hover {
+      box-shadow: -0.1rem -0.1rem 0.5rem var(--point-color);
+    }
+    .card_top .img_box img {
+      height: 7rem;
+    }
+    .card_bottom {
+      margin-top: 3rem;
+      .card_tit {
+        padding-top: 1rem;
+        font-size: 2.2rem;
+        font-weight: 400;
+        color: var(--point-color);
+        text-align: center;
+        letter-spacing: 1px;
+        &::after {
+          content: '';
+          position: absolute;
+          width: 90%;
+          height: 0.5rem;
+          top: 40%;
+          left: 5%;
+          background: var(--point-color);
+        }
+      }
+      .sub_txt {
+        font-size: 1.3rem;
+        color: var(--default-text);
+        text-align: center;
+        white-space: pre;
+      }
+    }
+  }
+}
+
+/* EXTRACTION MODAL */
+.modal_bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 11;
+}
+.extra_modal {
+  width: 35%;
+  top: calc(40% / 2);
+  left: calc(65% / 2);
+  padding: 3rem 2rem 6rem 2rem;
+  background: var(--default-color);
+  border-radius: 5px;
+  border: 1px solid var(--point-color);
+  z-index: 12;
+  .modal_header {
+    .close_btn {
+      width: 3rem;
+      > div {
+        width: 100%;
+        height: 0.3rem;
+        background: var(--point-color);
+        &:first-child {
+          transform: rotate(45deg);
+        }
+        &:last-child {
+          transform: rotate(-45deg);
+        }
+      }
+    }
+    .title_box {
+      .en_name {
+        font-size: 3rem;
+        font-weight: 400;
+        color: var(--point-color);
+        letter-spacing: 1px;
+      }
+      .ko_name {
+        font-size: 2rem;
+        font-weight: 400;
+        color: var(--default-text);
+      }
+    }
+  }
+  .modal_content {
+    .img_box {
+      margin-top: 3rem;
+      img {
+        border-radius: 5px;
+        border: 2px solid var(--point-color);
+        overflow: hidden;
+      }
+    }
+    .content_txt {
+      padding: 0 2rem;
+      margin-top: 3rem;
+      font-weight: 400;
+      color: var(--default-text);
+      word-break: keep-all;
+      line-height: 1.6;
+    }
+  }
+}

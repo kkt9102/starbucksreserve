@@ -1,0 +1,139 @@
+.sub_header {
+  position: relative;
+  width: 100%;
+  height: 25rem;
+  &::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url('../assets/images/sub_header.gif') no-repeat;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: 1;
+  }
+  .history_back {
+    width: 4rem;
+    height: 4rem;
+    top: 2rem;
+    left: 2rem;
+    z-index: 5;
+  }
+  .cont {
+    position: relative;
+    height: 100%;
+    z-index: 2;
+  }
+  .ko_name {
+    font-size: 3.8rem;
+    font-weight: 500;
+    color: var(--default-text);
+  }
+  .en_name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--point-color);
+    letter-spacing: 1px;
+  }
+}
+
+.coffee_product {
+  background: var(--default-color);
+  min-height: 100vh;
+  .coffee_body {
+    max-width: 60%;
+    padding-top: 4rem;
+    margin: 0 auto;
+    .img_box {
+      flex-basis: 55%;
+      img {
+        border: 2px solid var(--point-color);
+      }
+    }
+    .coffee_info {
+      flex-basis: 38%;
+      * {
+        color: var(--default-text);
+      }
+      .key_title {
+        font-size: 2.3rem;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+      .coffee_origin::before {
+        height: 3.5rem;
+      }
+      .origin_location {
+        font-size: 2.3rem;
+        font-weight: 600;
+        letter-spacing: 1.3px;
+        word-break: keep-all;
+      }
+      .coffee_info_chart {
+        margin-top: 3rem;
+        border: 1px solid var(--point-color);
+        > div {
+          padding: 1.5rem;
+          &:not(:last-child) {
+            border-bottom: 1px solid var(--point-color);
+          }
+        }
+        .key {
+          font-size: 1.7rem;
+          font-weight: 600;
+        }
+        svg {
+          width: 2rem;
+          height: 2rem;
+          &.none_fill path {
+            fill: none;
+          }
+        }
+      }
+    }
+  }
+  .line {
+    flex-basis: 100%;
+    max-width: 60%;
+    width: 60%;
+    height: 1px;
+    margin: 3rem auto;
+    background: var(--point-color);
+  }
+  .coffee_footer {
+    max-width: 60%;
+    padding-top: 0rem;
+    margin: 0 auto 3rem auto;
+    .proposal_extra {
+      flex-basis: 40%;
+      .extra_card.detail_view {
+        display: flex;
+        flex-basis: 100%;
+        margin: unset;
+        ul {
+          margin-top: 3rem;
+          li {
+            flex-basis: 45%;
+            max-height: 26.5rem;
+          }
+        }
+      }
+    }
+    .coffee_story {
+      flex-basis: 55%;
+    }
+    .proposal_extra .section_tit,
+    .coffee_story .section_tit {
+      font-size: 2.3rem;
+      color: var(--default-text);
+    }
+    .coffee_story .contents {
+      margin-top: 3rem;
+      color: var(--default-text);
+      word-break: keep-all;
+      line-height: 2.5rem;
+    }
+  }
+}

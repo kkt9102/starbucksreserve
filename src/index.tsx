@@ -1,0 +1,20 @@
+// MODULE
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter, HashRouter } from 'react-router-dom';
+// COMPONENT
+import App from './App';
+import reportWebVitals from './reportWebVitals';
+// STYLE
+import './styles/_index.css';
+
+const root = ReactDOM.createRoot(document.getElementById('root')!);
+root.render(
+  <React.StrictMode>
+    <HashRouter>
+      <App />
+    </HashRouter>
+  </React.StrictMode>
+);
+
+reportWebVitals();
