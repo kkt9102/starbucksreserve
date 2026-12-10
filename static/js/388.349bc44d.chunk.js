@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkstarbucks_reserve)?globalThis.webpackChunkstarbucks_reserve:globalThis.webpackChunkstarbucks_reserve=[]).push([[388],{388(r,s,e){e.r(s);var a=e(216);const c=()=>(0,a.jsx)(a.Fragment,{children:(0,a.jsx)("div",{children:"\uc798\ubabb\ub41c \uc811\uadfc\uc785\ub2c8\ub2e4."})});e.d(s,["default",0,c])}}]);
