@@ -1,6 +1,6 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "스타벅스 리저브",
+  "name": "스타벅스 리저브 홈페이지(포트폴리오용 프로젝트)",
   "icons": [
     {
       "src": "favicon.ico",
