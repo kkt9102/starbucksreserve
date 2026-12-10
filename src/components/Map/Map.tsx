@@ -67,7 +67,7 @@ const Map = () => {
             </div>
             <div class="store_img img_box">
               <div class="img_box">
-                <img src="" alt="해당 리저브매장 전경사진">
+                <img src="${process.env.PUBLIC_URL}/assets/images/store_img.gif" alt="해당 리저브매장 전경사진">
               </div>
             </div>
           </div>
